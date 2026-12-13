@@ -1,0 +1,21 @@
+site:
+  name: LAC OfflineXP
+  language: id
+  copyright_year: 2026
+  theme: windows-xp-classic
+  icon: Icon/icon.png
+  content: data/content.json
+
+navigation:
+  - home
+  - what-is-xp
+  - features
+  - history
+  - download
+  - about
+  - policy
+
+security:
+  distribute_windows_iso: false
+  publish_product_keys: false
+  external_links_require_https: true
