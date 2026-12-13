@@ -1,0 +1,221 @@
+{
+  "site": {
+    "title": "LAC OfflineXP",
+    "tagline": "Kenangan komputasi klasik, dalam tampilan Windows XP",
+    "owner": "LAC OfflineXP"
+  },
+  "navigation": [
+    { "id": "home", "label": "Beranda", "symbol": "⌂", "file": "index.html" },
+    { "id": "what-is-xp", "label": "Apa itu XP", "symbol": "i", "file": "pages/what-is-xp.html" },
+    { "id": "features", "label": "Ciri-ciri", "symbol": "✦", "file": "pages/features.html" },
+    { "id": "history", "label": "Sejarah", "symbol": "◷", "file": "pages/history.html" },
+    { "id": "download", "label": "Download", "symbol": "↓", "file": "pages/download.html" },
+    { "id": "about", "label": "About", "symbol": "?", "file": "pages/about.html" },
+    { "id": "policy", "label": "Policy", "symbol": "§", "file": "pages/policy.html" }
+  ],
+  "pages": {
+    "home": {
+      "eyebrow": "Selamat datang",
+      "title": "Windows XP, kembali ke desktop klasik",
+      "lead": "Jelajahi kisah sistem operasi yang memperkenalkan tampilan Luna, menu Start yang ikonik, dan pengalaman komputasi yang dikenang banyak orang.",
+      "sections": [
+        {
+          "heading": "Apa itu Windows XP?",
+          "paragraphs": [
+            "Windows XP adalah sistem operasi komputer pribadi dari Microsoft yang dirilis pada 25 Oktober 2001. Namanya berasal dari kata “experience”, dengan fokus pada pengalaman penggunaan yang lebih mudah."
+          ],
+          "bullets": [
+            "Dibangun di atas keluarga Windows NT.",
+            "Dirancang untuk penggunaan rumahan dan bisnis.",
+            "Tersedia dalam beberapa edisi dan arsitektur."
+          ]
+        },
+        {
+          "heading": "Ikon era komputasi",
+          "paragraphs": [
+            "Tema visual Luna, tombol Start hijau, dan taskbar biru menjadikan Windows XP mudah dikenali. Antarmukanya membawa nuansa cerah yang khas pada awal 2000-an."
+          ]
+        },
+        {
+          "heading": "Kenali sebelum mencoba",
+          "paragraphs": [
+            "Dukungan Windows XP telah berakhir pada 8 April 2014. Sistem ini tidak lagi menerima pembaruan keamanan rutin, sehingga tidak disarankan untuk penggunaan harian yang terhubung ke internet."
+          ]
+        }
+      ],
+      "notice": "Situs ini merupakan proyek informasi dan nostalgia, bukan situs resmi Microsoft. Windows XP sudah tidak didukung; gunakan hanya untuk pembelajaran atau perangkat/mesin virtual terisolasi."
+    },
+    "what-is-xp": {
+      "eyebrow": "Mengenal sistem operasi",
+      "title": "Apa itu Windows XP?",
+      "lead": "Windows XP adalah sistem operasi Microsoft yang menyatukan lini Windows untuk konsumen dan bisnis dalam satu keluarga berbasis Windows NT.",
+      "sections": [
+        {
+          "heading": "Arti nama dan peluncuran",
+          "paragraphs": [
+            "“XP” merujuk pada experience atau pengalaman. Microsoft merilis Windows XP pada 25 Oktober 2001 sebagai penerus Windows 2000 dan Windows Me."
+          ]
+        },
+        {
+          "heading": "Edisi dan arsitektur",
+          "paragraphs": [
+            "Edisi populer mencakup Home Edition dan Professional. Sebagian besar penggunaan awalnya memakai versi 32-bit, sementara Windows XP Professional x64 Edition hadir kemudian pada 2005."
+          ]
+        },
+        {
+          "heading": "Dukungan saat ini",
+          "paragraphs": [
+            "Dukungan arus utama dan dukungan tambahan telah berakhir. Aplikasi modern, situs web, dan perangkat keras baru mungkin tidak kompatibel."
+          ]
+        }
+      ],
+      "notice": "Informasi ini bersifat historis. Jangan mengandalkan Windows XP untuk menyimpan data sensitif atau aktivitas online."
+    },
+    "features": {
+      "eyebrow": "Yang membuatnya khas",
+      "title": "Ciri-ciri Windows XP",
+      "lead": "Perpaduan antarmuka yang mudah dikenali dan fitur yang menjadi bagian dari keseharian pengguna PC pada masanya.",
+      "sections": [
+        {
+          "heading": "Tampilan Luna",
+          "bullets": [
+            "Tema biru-hijau cerah dengan sudut jendela membulat.",
+            "Menu Start dua kolom dan taskbar biru.",
+            "Wallpaper Bliss menjadi salah satu gambar desktop paling dikenal."
+          ]
+        },
+        {
+          "heading": "Kemudahan penggunaan",
+          "bullets": [
+            "Fast User Switching membantu beberapa pengguna berbagi satu komputer.",
+            "System Restore membantu memulihkan konfigurasi sistem.",
+            "Pencarian file dan bantuan terintegrasi di sistem."
+          ]
+        },
+        {
+          "heading": "Basis Windows NT",
+          "paragraphs": [
+            "Windows XP membawa stabilitas keluarga Windows NT ke produk konsumen, dengan akun pengguna dan model hak akses yang lebih matang dibandingkan lini Windows 9x."
+          ]
+        },
+        {
+          "heading": "Kompatibilitas zamannya",
+          "paragraphs": [
+            "Dukungan luas untuk perangkat dan perangkat lunak lama membantu XP bertahan lama. Kompatibilitas tersebut bukan jaminan dukungan untuk perangkat lunak atau jaringan masa kini."
+          ]
+        }
+      ]
+    },
+    "history": {
+      "eyebrow": "Perjalanan waktu",
+      "title": "Sejarah singkat Windows XP",
+      "lead": "Dari rilis yang sangat populer hingga akhir dukungan, Windows XP menandai satu generasi penting dalam sejarah PC.",
+      "sections": [
+        {
+          "heading": "2001 - Rilis",
+          "paragraphs": [
+            "Windows XP diluncurkan pada 25 Oktober 2001 dengan edisi Home dan Professional, serta antarmuka Luna yang baru."
+          ]
+        },
+        {
+          "heading": "2004 - Service Pack 2",
+          "paragraphs": [
+            "Service Pack 2 membawa pembaruan keamanan besar, termasuk pengaturan Windows Firewall yang lebih mudah dijangkau."
+          ]
+        },
+        {
+          "heading": "2008 - Service Pack 3",
+          "paragraphs": [
+            "Service Pack 3 menjadi paket layanan utama terakhir untuk Windows XP."
+          ]
+        },
+        {
+          "heading": "2014 - Akhir dukungan",
+          "paragraphs": [
+            "Microsoft mengakhiri dukungan Windows XP pada 8 April 2014. Setelah itu, pembaruan keamanan reguler tidak lagi tersedia."
+          ]
+        }
+      ],
+      "notice": "Tanggal dan ringkasan di halaman ini disajikan untuk tujuan edukasi dan nostalgia."
+    },
+    "download": {
+      "eyebrow": "Media instalasi dan alat",
+      "title": "Download",
+      "lead": "Gunakan media dan lisensi Windows XP yang memang Anda miliki. Halaman ini tidak meng-host file ISO dan tidak menyediakan product key.",
+      "sections": [
+        {
+          "heading": "Media Windows XP",
+          "paragraphs": [
+            "Gunakan media instalasi asli yang Anda miliki dan berhak gunakan, lalu ikuti ketentuan lisensinya. Untuk pengganti media yang hilang, tanyakan kepada Microsoft atau penjual resmi mengenai opsi yang sah."
+          ],
+          "bullets": [
+            "Pastikan lisensi sesuai dengan edisi Windows yang akan dipasang.",
+            "Jangan gunakan product key yang dibagikan oleh orang lain atau situs tidak resmi.",
+            "Simpan salinan cadangan media dan data penting dengan aman."
+          ]
+        },
+        {
+          "heading": "Rufus",
+          "paragraphs": [
+            "Rufus adalah utilitas resmi untuk membuat media USB bootable dari berkas image yang sudah Anda miliki dan berhak gunakan. Ikuti petunjuk di situs resminya dan periksa kembali drive sebelum menulis karena isinya dapat terhapus."
+          ],
+          "action": {
+            "label": "Buka situs resmi Rufus",
+            "url": "https://rufus.ie/en/"
+          }
+        }
+      ],
+      "notice": "Windows XP tidak lagi menerima pembaruan keamanan reguler. Bila hanya untuk eksperimen, gunakan mesin virtual atau komputer terisolasi dan hindari menghubungkannya ke internet."
+    },
+    "about": {
+      "eyebrow": "Tentang proyek",
+      "title": "About LAC OfflineXP",
+      "lead": "Proyek kecil untuk merayakan nostalgia Windows XP sekaligus menyampaikan konteks keamanan dan dukungannya saat ini.",
+      "sections": [
+        {
+          "heading": "Tujuan situs",
+          "paragraphs": [
+            "LAC OfflineXP menyajikan informasi ringkas tentang sejarah, tampilan, dan karakteristik Windows XP dalam antarmuka yang terinspirasi desktop klasik."
+          ]
+        },
+        {
+          "heading": "Teknologi",
+          "paragraphs": [
+            "Situs statis ini menggunakan HTML, CSS, JavaScript, JSON, dan YAML tanpa kerangka kerja atau pelacak pihak ketiga."
+          ]
+        },
+        {
+          "heading": "Merek dagang",
+          "paragraphs": [
+            "Windows dan Windows XP adalah merek dagang Microsoft. Proyek ini tidak berafiliasi, disponsori, atau didukung oleh Microsoft."
+          ]
+        }
+      ]
+    },
+    "policy": {
+      "eyebrow": "Informasi penggunaan",
+      "title": "Policy & privasi",
+      "lead": "Penjelasan singkat mengenai data, tautan eksternal, dan batas penggunaan informasi di situs ini.",
+      "sections": [
+        {
+          "heading": "Privasi",
+          "paragraphs": [
+            "Situs statis ini tidak meminta atau menyimpan data pribadi dan tidak menggunakan analitik atau cookie pelacakan."
+          ]
+        },
+        {
+          "heading": "Tautan pihak ketiga",
+          "paragraphs": [
+            "Tautan ke situs eksternal disediakan untuk kenyamanan. Situs tujuan memiliki kebijakan privasinya sendiri; tinjau kebijakan tersebut sebelum mengunduh atau memberikan informasi."
+          ]
+        },
+        {
+          "heading": "Batas informasi",
+          "paragraphs": [
+            "Konten disediakan untuk tujuan edukasi dan nostalgia tanpa jaminan kelengkapan atau kompatibilitas. Selalu periksa sumber dan ketentuan lisensi yang berlaku."
+          ]
+        }
+      ]
+    }
+  }
+}
